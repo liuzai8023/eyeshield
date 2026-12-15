@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">护眼科研助手</string>
+    <string name="accessibility_desc">仅用于为悬浮小圆点提供全局返回键功能，不读取屏幕任何隐私内容。</string>
+</resources>
