@@ -223,9 +223,8 @@ public class MainActivity extends Activity {
         backTitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
 
         TextView backHint = new TextView(this);
-        backHint.setText("• 单击小圆点 = 系统返回
-• 长按小圆点 = 重新打开本面板
-• 拖动后自动吸附屏幕边缘，不挡论文文字");
+        backHint.setText("• 单击小圆点 = 系统返回\n• 长按小圆点 = 重新打开本面板\n• 拖动后自动吸附屏幕边缘，不挡论文文字");
+
         backHint.setTextColor(Color.parseColor("#9E9E9E"));
         backHint.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         backHint.setPadding(0, dp(6), 0, dp(10));
